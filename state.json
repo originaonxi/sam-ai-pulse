@@ -1,17 +1,7 @@
 {
- "issue": 53,
- "last_run": "2026-11-28",
+ "issue": 54,
+ "last_run": "2026-11-29",
  "sent_canon": [
-  "https://arxiv.org/abs/2611.10439",
-  "https://arxiv.org/abs/2611.16409",
-  "https://arxiv.org/abs/2611.16009",
-  "https://arxiv.org/abs/2611.14256",
-  "https://github.com/therizwan/community-claude-code",
-  "https://github.com/crommaai/crommacode",
-  "https://github.com/tealagentrevive/ai--manus",
-  "https://huggingface.co/huihui-ai/huihui-qwen3.8-27b-abliterated-gguf",
-  "https://huggingface.co/davidau/qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf",
-  "https://huggingface.co/ccore/qwen3.5-4b-3d-coder",
   "https://arxiv.org/abs/2611.12872",
   "https://arxiv.org/abs/2611.17334",
   "https://arxiv.org/abs/2611.16728",
@@ -151,6 +141,16 @@
   "https://github.com/zds-xiaoxin/stardust",
   "https://huggingface.co/facebook/sam3",
   "https://huggingface.co/sand-ai/magi-2-preview",
-  "https://huggingface.co/llamaindex/ocria-nano-1"
+  "https://huggingface.co/llamaindex/ocria-nano-1",
+  "https://arxiv.org/abs/2611.21155",
+  "https://arxiv.org/abs/2611.28732",
+  "https://arxiv.org/abs/2611.29829",
+  "https://arxiv.org/abs/2611.32786",
+  "https://github.com/dasungta/codex-cu-bridge",
+  "https://github.com/deadinternetstudios/100x-engineer-skill",
+  "https://github.com/sous-labs/songe",
+  "https://huggingface.co/davidau/qwen3.8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-neo-coder-max-mtp-gguf",
+  "https://huggingface.co/ista-daslab/inkling-2-mini-gsq-rco-gguf",
+  "https://huggingface.co/kandinskylab/kandinsky-imagesr-2.0"
  ]
 }
