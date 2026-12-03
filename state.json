@@ -1,17 +1,7 @@
 {
- "issue": 56,
- "last_run": "2026-12-02",
+ "issue": 57,
+ "last_run": "2026-12-03",
  "sent_canon": [
-  "https://arxiv.org/abs/2611.17933",
-  "https://arxiv.org/abs/2611.16661",
-  "https://arxiv.org/abs/2611.21607",
-  "https://arxiv.org/abs/2611.21003",
-  "https://github.com/sybil-solutions/inference-optimisation-skill",
-  "https://github.com/hridaya423/phonedriver",
-  "https://github.com/fumbdendade19718/blender-ai-copilot-desk",
-  "https://huggingface.co/pyannote/speaker-diarization-3.1",
-  "https://huggingface.co/speridlabs/idol",
-  "https://huggingface.co/thinkingmachines/inkling-2-small",
   "https://arxiv.org/abs/2611.22055",
   "https://arxiv.org/abs/2611.15671",
   "https://arxiv.org/abs/2611.23034",
@@ -151,6 +141,16 @@
   "https://github.com/cosmosomo/webai2pc",
   "https://huggingface.co/baidu/unlimited-svg",
   "https://huggingface.co/amazon-fmr/ergo",
-  "https://huggingface.co/mistralai/mistral-multimodal-embed-1b"
+  "https://huggingface.co/mistralai/mistral-multimodal-embed-1b",
+  "https://arxiv.org/abs/2611.40798",
+  "https://arxiv.org/abs/2612.03065",
+  "https://arxiv.org/abs/2612.03900",
+  "https://arxiv.org/abs/2611.31891",
+  "https://github.com/dicseek/gemlatch",
+  "https://github.com/sherwinvishesh/clara",
+  "https://github.com/andrewngcanton-gif/mcp-superassistant-g",
+  "https://huggingface.co/google/cellgemma-e4b",
+  "https://huggingface.co/lumineresearch/lumine2",
+  "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
  ]
 }
