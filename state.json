@@ -1,17 +1,7 @@
 {
- "issue": 59,
- "last_run": "2026-12-05",
+ "issue": 60,
+ "last_run": "2026-12-06",
  "sent_canon": [
-  "https://arxiv.org/abs/2611.26444",
-  "https://arxiv.org/abs/2611.26248",
-  "https://arxiv.org/abs/2611.25387",
-  "https://arxiv.org/abs/2611.21373",
-  "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
-  "https://github.com/zavi2997-droid/claude-code-agent-workspace",
-  "https://github.com/keli-wen/cospan",
-  "https://huggingface.co/facebook/sam-3d-body-dinov3",
-  "https://huggingface.co/tencent/hy4-flash",
-  "https://huggingface.co/sensenova/sensenova-loop-9b",
   "https://arxiv.org/abs/2611.21053",
   "https://arxiv.org/abs/2611.26408",
   "https://arxiv.org/abs/2611.20455",
@@ -151,6 +141,16 @@
   "https://github.com/krittof/synapsevault",
   "https://huggingface.co/qwen/qwen4-35b-a3b-fp8",
   "https://huggingface.co/openbmb/minicpm5-15b-a2.5b",
-  "https://huggingface.co/atomicchat/qwen4-35b-a3b-uncensored-gguf"
+  "https://huggingface.co/atomicchat/qwen4-35b-a3b-uncensored-gguf",
+  "https://arxiv.org/abs/2611.41408",
+  "https://arxiv.org/abs/2612.04936",
+  "https://arxiv.org/abs/2612.02599",
+  "https://arxiv.org/abs/2611.36740",
+  "https://github.com/sakura-0311/gemini-computeruse",
+  "https://github.com/matheusmongarde/zapflow",
+  "https://github.com/beingmogutter/t3code-extended",
+  "https://huggingface.co/orcarouter/qwen4-35b-a3b-abliterated-gguf",
+  "https://huggingface.co/google/medgemma-2-26b-a4b-it",
+  "https://huggingface.co/google/medgemma-2-e4b-it"
  ]
 }
