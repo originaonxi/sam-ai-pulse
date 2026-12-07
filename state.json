@@ -1,17 +1,7 @@
 {
- "issue": 60,
- "last_run": "2026-12-06",
+ "issue": 61,
+ "last_run": "2026-12-07",
  "sent_canon": [
-  "https://arxiv.org/abs/2611.21053",
-  "https://arxiv.org/abs/2611.26408",
-  "https://arxiv.org/abs/2611.20455",
-  "https://arxiv.org/abs/2611.26511",
-  "https://github.com/w01fb0ss/pibot",
-  "https://github.com/mankidev/antialgorithm",
-  "https://github.com/topapothecarycanal/ai--manus2.0",
-  "https://huggingface.co/thinkingmachines/inkling-2-mini",
-  "https://huggingface.co/sentinel7/h3",
-  "https://huggingface.co/apple/fastframes-l",
   "https://arxiv.org/abs/2611.25005",
   "https://arxiv.org/abs/2611.26298",
   "https://arxiv.org/abs/2611.24193",
@@ -151,6 +141,16 @@
   "https://github.com/beingmogutter/t3code-extended",
   "https://huggingface.co/orcarouter/qwen4-35b-a3b-abliterated-gguf",
   "https://huggingface.co/google/medgemma-2-26b-a4b-it",
-  "https://huggingface.co/google/medgemma-2-e4b-it"
+  "https://huggingface.co/google/medgemma-2-e4b-it",
+  "https://arxiv.org/abs/2612.06252",
+  "https://arxiv.org/abs/2612.06945",
+  "https://arxiv.org/abs/2612.06478",
+  "https://arxiv.org/abs/2612.07080",
+  "https://github.com/wrong-nebula/sculta",
+  "https://github.com/sakura-0311/open-computeruse",
+  "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
+  "https://huggingface.co/ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
+  "https://huggingface.co/strata-engine/qwen4-35b-a3b-strata",
+  "https://huggingface.co/openuncensored/qwen4-35b-a3b-uncensored"
  ]
 }
