@@ -1,17 +1,7 @@
 {
- "issue": 61,
- "last_run": "2026-12-07",
+ "issue": 62,
+ "last_run": "2026-12-08",
  "sent_canon": [
-  "https://arxiv.org/abs/2611.25005",
-  "https://arxiv.org/abs/2611.26298",
-  "https://arxiv.org/abs/2611.24193",
-  "https://arxiv.org/abs/2611.26073",
-  "https://github.com/el4cteo/fast-anything",
-  "https://github.com/jimliu/open-artifact",
-  "https://github.com/ysunyang4/nexus",
-  "https://huggingface.co/unsloth/inkling-2-mini-gguf",
-  "https://huggingface.co/sulphurai/sulphur-3",
-  "https://huggingface.co/inworld/voice-isolator",
   "https://arxiv.org/abs/2611.25252",
   "https://arxiv.org/abs/2611.26613",
   "https://arxiv.org/abs/2611.15449",
@@ -151,6 +141,16 @@
   "https://github.com/kuraneko1/gemini-desktop-commander-mcp",
   "https://huggingface.co/ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
   "https://huggingface.co/strata-engine/qwen4-35b-a3b-strata",
-  "https://huggingface.co/openuncensored/qwen4-35b-a3b-uncensored"
+  "https://huggingface.co/openuncensored/qwen4-35b-a3b-uncensored",
+  "https://arxiv.org/abs/2612.06732",
+  "https://arxiv.org/abs/2612.11071",
+  "https://arxiv.org/abs/2612.10041",
+  "https://arxiv.org/abs/2612.11007",
+  "https://github.com/maxingaussian/all-in-1-swarm",
+  "https://github.com/attack030130/crossnode",
+  "https://github.com/hkuds/game-anything",
+  "https://huggingface.co/thinkingmachines/inkling-2-mini",
+  "https://huggingface.co/obliteratus/qwen4-35b-a3b-obliterated",
+  "https://huggingface.co/cactus-compute/mirage"
  ]
 }
