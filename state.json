@@ -1,17 +1,7 @@
 {
- "issue": 69,
+ "issue": 70,
  "last_run": "2026-12-16",
  "sent_canon": [
-  "https://arxiv.org/abs/2611.36888",
-  "https://arxiv.org/abs/2611.35465",
-  "https://arxiv.org/abs/2611.26722",
-  "https://arxiv.org/abs/2611.34529",
-  "https://github.com/nagisanzenin/nonhuman",
-  "https://github.com/narmi924/slipwing",
-  "https://github.com/erkamyaman/safe-anything",
-  "https://huggingface.co/inclusionai/ling-3.2-air",
-  "https://huggingface.co/atomicchat/ternary-bonsai-2.5-27b-uncensored-gguf",
-  "https://huggingface.co/inclusionai/ming-image-0.2-design",
   "https://arxiv.org/abs/2611.41434",
   "https://arxiv.org/abs/2611.37149",
   "https://arxiv.org/abs/2611.37223",
@@ -151,6 +141,16 @@
   "https://github.com/saadkamal/opensky",
   "https://huggingface.co/huihui-ai/huihui-qwen4-35b-a3b-abliterated-gguf",
   "https://huggingface.co/unsloth/deepseek-v4.1-flash-1214-gguf",
-  "https://huggingface.co/openuncensored/deepseek-v4.1-flash-1214-uncensored"
+  "https://huggingface.co/openuncensored/deepseek-v4.1-flash-1214-uncensored",
+  "https://arxiv.org/abs/2612.18018",
+  "https://arxiv.org/abs/2612.24280",
+  "https://arxiv.org/abs/2612.21257",
+  "https://arxiv.org/abs/2612.20089",
+  "https://github.com/icodehq/icode-dive",
+  "https://github.com/nexu-io/opendesign-tv",
+  "https://github.com/eschatialabs/localdive",
+  "https://huggingface.co/shinmegamiboson/qwen4-35b-a3b-lookatmyquant-3.5-10.6gb",
+  "https://huggingface.co/cloudflare/clef-2",
+  "https://huggingface.co/thinkingmachines/inkling-2-mini-base"
  ]
 }
