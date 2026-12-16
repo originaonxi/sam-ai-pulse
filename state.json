@@ -1,17 +1,7 @@
 {
- "issue": 68,
- "last_run": "2026-12-15",
+ "issue": 69,
+ "last_run": "2026-12-16",
  "sent_canon": [
-  "https://arxiv.org/abs/2611.21155",
-  "https://arxiv.org/abs/2611.28732",
-  "https://arxiv.org/abs/2611.29829",
-  "https://arxiv.org/abs/2611.32786",
-  "https://github.com/dasungta/codex-cu-bridge",
-  "https://github.com/deadinternetstudios/100x-engineer-skill",
-  "https://github.com/sous-labs/songe",
-  "https://huggingface.co/davidau/qwen3.8-27b-turbo-fable-cold-fusion-735-882-heretic-uncensored-neo-coder-max-mtp-gguf",
-  "https://huggingface.co/ista-daslab/inkling-2-mini-gsq-rco-gguf",
-  "https://huggingface.co/kandinskylab/kandinsky-imagesr-2.0",
   "https://arxiv.org/abs/2611.36888",
   "https://arxiv.org/abs/2611.35465",
   "https://arxiv.org/abs/2611.26722",
@@ -151,6 +141,16 @@
   "https://github.com/clipy-recorder/claude-code-screen-recorder",
   "https://huggingface.co/deepseek-ai/deepseek-v4.1-flash-1214",
   "https://huggingface.co/steelmanlabs/dexter-1-0.8b",
-  "https://huggingface.co/weightspacelabs/theta-3b"
+  "https://huggingface.co/weightspacelabs/theta-3b",
+  "https://arxiv.org/abs/2612.06439",
+  "https://arxiv.org/abs/2612.21970",
+  "https://arxiv.org/abs/2612.20074",
+  "https://arxiv.org/abs/2612.21234",
+  "https://github.com/walidboulanouar/freefall",
+  "https://github.com/lymvista/deskdive",
+  "https://github.com/saadkamal/opensky",
+  "https://huggingface.co/huihui-ai/huihui-qwen4-35b-a3b-abliterated-gguf",
+  "https://huggingface.co/unsloth/deepseek-v4.1-flash-1214-gguf",
+  "https://huggingface.co/openuncensored/deepseek-v4.1-flash-1214-uncensored"
  ]
 }
