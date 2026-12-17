@@ -1,17 +1,7 @@
 {
- "issue": 70,
- "last_run": "2026-12-16",
+ "issue": 71,
+ "last_run": "2026-12-17",
  "sent_canon": [
-  "https://arxiv.org/abs/2611.41434",
-  "https://arxiv.org/abs/2611.37149",
-  "https://arxiv.org/abs/2611.37223",
-  "https://arxiv.org/abs/2611.41797",
-  "https://github.com/lacquerflaky83/swarmui-cuda",
-  "https://github.com/eust-w/open-robotics-plugin",
-  "https://github.com/cosmosomo/webai2pc",
-  "https://huggingface.co/baidu/unlimited-svg",
-  "https://huggingface.co/amazon-fmr/ergo",
-  "https://huggingface.co/mistralai/mistral-multimodal-embed-1b",
   "https://arxiv.org/abs/2611.40798",
   "https://arxiv.org/abs/2612.03065",
   "https://arxiv.org/abs/2612.03900",
@@ -151,6 +141,16 @@
   "https://github.com/eschatialabs/localdive",
   "https://huggingface.co/shinmegamiboson/qwen4-35b-a3b-lookatmyquant-3.5-10.6gb",
   "https://huggingface.co/cloudflare/clef-2",
-  "https://huggingface.co/thinkingmachines/inkling-2-mini-base"
+  "https://huggingface.co/thinkingmachines/inkling-2-mini-base",
+  "https://arxiv.org/abs/2612.19034",
+  "https://arxiv.org/abs/2612.26190",
+  "https://arxiv.org/abs/2612.10899",
+  "https://arxiv.org/abs/2612.22634",
+  "https://github.com/nexu-io/opentv",
+  "https://github.com/generated-computers/gcpu",
+  "https://github.com/valen-team/open-skydive",
+  "https://huggingface.co/facebook/sam3",
+  "https://huggingface.co/atomicchat/deepseek-v4.1-flash-1214-uncensored-gsq-rco-gguf",
+  "https://huggingface.co/banyohavlusu23/qwen4-35b-a3b-fable-5-coding-distilled-gguf"
  ]
 }
