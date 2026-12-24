@@ -1,17 +1,7 @@
 {
- "issue": 77,
- "last_run": "2026-12-23",
+ "issue": 78,
+ "last_run": "2026-12-24",
  "sent_canon": [
-  "https://arxiv.org/abs/2612.12957",
-  "https://arxiv.org/abs/2612.11792",
-  "https://arxiv.org/abs/2612.06285",
-  "https://arxiv.org/abs/2612.13675",
-  "https://github.com/huuufu/deskuse",
-  "https://github.com/mingzi206-gh/gembridge",
-  "https://github.com/browser-use/ui-harness",
-  "https://huggingface.co/jesdga/qwen4-35b-a3b-basalt",
-  "https://huggingface.co/sc117/qwen4-35b-a3b-abliterated-ud-gguf",
-  "https://huggingface.co/coherelabs/cohere-transcribe-2.0",
   "https://arxiv.org/abs/2609.27461",
   "https://arxiv.org/abs/2612.12407",
   "https://arxiv.org/abs/2612.15336",
@@ -151,6 +141,16 @@
   "https://github.com/khang99kl/orca",
   "https://huggingface.co/ista-daslab/qwen4-35b-a3b-gsq-rco-gguf",
   "https://huggingface.co/huggingfaceswarms/smolswarm-9b",
-  "https://huggingface.co/comfy-org/comfy-tatami"
+  "https://huggingface.co/comfy-org/comfy-tatami",
+  "https://arxiv.org/abs/2612.38306",
+  "https://arxiv.org/abs/2612.39625",
+  "https://arxiv.org/abs/2612.34691",
+  "https://arxiv.org/abs/2612.38446",
+  "https://github.com/oldfast1998/superagi",
+  "https://github.com/qybaihe/skyphone",
+  "https://github.com/huizhi-ai/ai-iam",
+  "https://huggingface.co/google/embeddinggemma-biomed",
+  "https://huggingface.co/zai-org/glm-5.4",
+  "https://huggingface.co/jesdga/mistral-5-nano-basalt"
  ]
 }
