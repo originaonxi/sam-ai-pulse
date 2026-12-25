@@ -1,17 +1,7 @@
 {
- "issue": 78,
- "last_run": "2026-12-24",
+ "issue": 79,
+ "last_run": "2026-12-25",
  "sent_canon": [
-  "https://arxiv.org/abs/2609.27461",
-  "https://arxiv.org/abs/2612.12407",
-  "https://arxiv.org/abs/2612.15336",
-  "https://arxiv.org/abs/2612.14093",
-  "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
-  "https://github.com/el4cteo/rust-blender-mcp",
-  "https://github.com/ethanplusai/designtaste",
-  "https://huggingface.co/nanbeige/nanbeige4.3-3b",
-  "https://huggingface.co/ideogram-ai/ideogram-4.6-dev",
-  "https://huggingface.co/sliderforthewin/looped-qwen4-35b-a3b",
   "https://arxiv.org/abs/2612.17172",
   "https://arxiv.org/abs/2611.40844",
   "https://arxiv.org/abs/2612.16984",
@@ -151,6 +141,16 @@
   "https://github.com/huizhi-ai/ai-iam",
   "https://huggingface.co/google/embeddinggemma-biomed",
   "https://huggingface.co/zai-org/glm-5.4",
-  "https://huggingface.co/jesdga/mistral-5-nano-basalt"
+  "https://huggingface.co/jesdga/mistral-5-nano-basalt",
+  "https://arxiv.org/abs/2612.37946",
+  "https://arxiv.org/abs/2612.41332",
+  "https://arxiv.org/abs/2612.32047",
+  "https://arxiv.org/abs/2612.31967",
+  "https://github.com/opencacheslow1987/anythingllm",
+  "https://github.com/onlyterp/terppilot",
+  "https://github.com/ftooling/fcode",
+  "https://huggingface.co/generalreasoning/relic-y2k-20b-chat",
+  "https://huggingface.co/unsloth/nemochonk-nano-95b-a7b-preview-gguf",
+  "https://huggingface.co/meta-models/muse-glimmer-1.5-30b-gguf"
  ]
 }
