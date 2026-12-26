@@ -1,17 +1,7 @@
 {
- "issue": 79,
- "last_run": "2026-12-25",
+ "issue": 80,
+ "last_run": "2026-12-26",
  "sent_canon": [
-  "https://arxiv.org/abs/2612.17172",
-  "https://arxiv.org/abs/2611.40844",
-  "https://arxiv.org/abs/2612.16984",
-  "https://arxiv.org/abs/2612.16400",
-  "https://github.com/51bodila/all-uncensored-ai",
-  "https://github.com/nvlabs/nanolize",
-  "https://github.com/sarvarbekabdupattoyev/dictator-win",
-  "https://huggingface.co/lightricks/ltx-2.5",
-  "https://huggingface.co/ideogram-ai/ideogram-4.6-dev-comfy",
-  "https://huggingface.co/google/magenta-realtime-3",
   "https://arxiv.org/abs/2612.13730",
   "https://arxiv.org/abs/2612.17132",
   "https://arxiv.org/abs/2612.15230",
@@ -151,6 +141,16 @@
   "https://github.com/ftooling/fcode",
   "https://huggingface.co/generalreasoning/relic-y2k-20b-chat",
   "https://huggingface.co/unsloth/nemochonk-nano-95b-a7b-preview-gguf",
-  "https://huggingface.co/meta-models/muse-glimmer-1.5-30b-gguf"
+  "https://huggingface.co/meta-models/muse-glimmer-1.5-30b-gguf",
+  "https://arxiv.org/abs/2612.41368",
+  "https://arxiv.org/abs/2612.35130",
+  "https://arxiv.org/abs/2612.41432",
+  "https://arxiv.org/abs/2612.38897",
+  "https://github.com/erfanzar/inferrax",
+  "https://github.com/zeeekh35k/deepseek-pojia",
+  "https://github.com/vunokfertoas/artex",
+  "https://huggingface.co/nvidia/nvidia-nemotron-labs-dory2.0-4b-gguf",
+  "https://huggingface.co/ista-daslab/muse-glimmer-1.5-30b-gsq-rco-gguf",
+  "https://huggingface.co/fermionresearch/neutrino-2"
  ]
 }
