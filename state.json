@@ -1,17 +1,7 @@
 {
- "issue": 80,
- "last_run": "2026-12-26",
+ "issue": 81,
+ "last_run": "2026-12-27",
  "sent_canon": [
-  "https://arxiv.org/abs/2612.13730",
-  "https://arxiv.org/abs/2612.17132",
-  "https://arxiv.org/abs/2612.15230",
-  "https://arxiv.org/abs/2612.16321",
-  "https://github.com/hejingzhouai/geminidock",
-  "https://github.com/51bodila/awesome-chatgpt-trading",
-  "https://github.com/nicolascarrasco/trumanbox",
-  "https://huggingface.co/genspi/vidu-s3",
-  "https://huggingface.co/coherelabs/cohere-transcribe-2.0-nano",
-  "https://huggingface.co/ukisai/swift-qwen4-35b-a3b",
   "https://arxiv.org/abs/2612.17346",
   "https://arxiv.org/abs/2612.07307",
   "https://arxiv.org/abs/2612.15931",
@@ -151,6 +141,16 @@
   "https://github.com/vunokfertoas/artex",
   "https://huggingface.co/nvidia/nvidia-nemotron-labs-dory2.0-4b-gguf",
   "https://huggingface.co/ista-daslab/muse-glimmer-1.5-30b-gsq-rco-gguf",
-  "https://huggingface.co/fermionresearch/neutrino-2"
+  "https://huggingface.co/fermionresearch/neutrino-2",
+  "https://arxiv.org/abs/2612.41229",
+  "https://arxiv.org/abs/2612.41450",
+  "https://arxiv.org/abs/2612.41057",
+  "https://arxiv.org/abs/2612.34280",
+  "https://github.com/realmatthewhsu/folkbench-mcp",
+  "https://github.com/pyckamil/skyfall",
+  "https://github.com/context-dot-dev/blood-browser",
+  "https://huggingface.co/lightricks/ltx-2.5",
+  "https://huggingface.co/ideogram-ai/ideogram-4.6-dev-comfy",
+  "https://huggingface.co/nvidia/nvidia-nemotron-labs-dory2.0-4b-bf16"
  ]
 }
