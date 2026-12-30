@@ -1,17 +1,7 @@
 {
- "issue": 83,
- "last_run": "2026-12-29",
+ "issue": 84,
+ "last_run": "2026-12-30",
  "sent_canon": [
-  "https://arxiv.org/abs/2612.06439",
-  "https://arxiv.org/abs/2612.21970",
-  "https://arxiv.org/abs/2612.20074",
-  "https://arxiv.org/abs/2612.21234",
-  "https://github.com/walidboulanouar/freefall",
-  "https://github.com/lymvista/deskdive",
-  "https://github.com/saadkamal/opensky",
-  "https://huggingface.co/huihui-ai/huihui-qwen4-35b-a3b-abliterated-gguf",
-  "https://huggingface.co/unsloth/deepseek-v4.1-flash-1214-gguf",
-  "https://huggingface.co/openuncensored/deepseek-v4.1-flash-1214-uncensored",
   "https://arxiv.org/abs/2612.18018",
   "https://arxiv.org/abs/2612.24280",
   "https://arxiv.org/abs/2612.21257",
@@ -151,6 +141,16 @@
   "https://github.com/superdesk-one/superdesk",
   "https://huggingface.co/ista-daslab/deepseek-v4.1-flash-1214-gsq-rco-gguf",
   "https://huggingface.co/inclusionai/ling-3.3-flash",
-  "https://huggingface.co/sand-ai/magi-2"
+  "https://huggingface.co/sand-ai/magi-2",
+  "https://arxiv.org/abs/2612.46308",
+  "https://arxiv.org/abs/2612.37570",
+  "https://arxiv.org/abs/2612.43363",
+  "https://arxiv.org/abs/2609.35806",
+  "https://github.com/anycua/kalino",
+  "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+  "https://github.com/shroomgaze/muse-app",
+  "https://huggingface.co/meta-llama/meta-llama-3-8b-instruct",
+  "https://huggingface.co/deepseek-ai/deepseek-v4.1-flash-1214",
+  "https://huggingface.co/facebook/sam-3d-body-dinov3"
  ]
 }
