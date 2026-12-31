@@ -1,17 +1,7 @@
 {
- "issue": 84,
- "last_run": "2026-12-30",
+ "issue": 85,
+ "last_run": "2026-12-31",
  "sent_canon": [
-  "https://arxiv.org/abs/2612.18018",
-  "https://arxiv.org/abs/2612.24280",
-  "https://arxiv.org/abs/2612.21257",
-  "https://arxiv.org/abs/2612.20089",
-  "https://github.com/icodehq/icode-dive",
-  "https://github.com/nexu-io/opendesign-tv",
-  "https://github.com/eschatialabs/localdive",
-  "https://huggingface.co/shinmegamiboson/qwen4-35b-a3b-lookatmyquant-3.5-10.6gb",
-  "https://huggingface.co/cloudflare/clef-2",
-  "https://huggingface.co/thinkingmachines/inkling-2-mini-base",
   "https://arxiv.org/abs/2612.19034",
   "https://arxiv.org/abs/2612.26190",
   "https://arxiv.org/abs/2612.10899",
@@ -151,6 +141,16 @@
   "https://github.com/shroomgaze/muse-app",
   "https://huggingface.co/meta-llama/meta-llama-3-8b-instruct",
   "https://huggingface.co/deepseek-ai/deepseek-v4.1-flash-1214",
-  "https://huggingface.co/facebook/sam-3d-body-dinov3"
+  "https://huggingface.co/facebook/sam-3d-body-dinov3",
+  "https://arxiv.org/abs/2612.48633",
+  "https://arxiv.org/abs/2612.48731",
+  "https://arxiv.org/abs/2612.45616",
+  "https://arxiv.org/abs/2612.48479",
+  "https://github.com/deadinternetstudios/wet-pixels",
+  "https://github.com/hawerjamon/gpt-pojia",
+  "https://github.com/alisharjeell/buadive",
+  "https://huggingface.co/openbmb/minicpm-o-5_5",
+  "https://huggingface.co/inclusionai/agent-venus-35ba3b",
+  "https://huggingface.co/ista-daslab/nemochonk-nano-95b-a7b-preview-gsq-rco-gguf"
  ]
 }
