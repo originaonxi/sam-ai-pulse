@@ -1,17 +1,7 @@
 {
- "issue": 85,
- "last_run": "2026-12-31",
+ "issue": 86,
+ "last_run": "2027-01-01",
  "sent_canon": [
-  "https://arxiv.org/abs/2612.19034",
-  "https://arxiv.org/abs/2612.26190",
-  "https://arxiv.org/abs/2612.10899",
-  "https://arxiv.org/abs/2612.22634",
-  "https://github.com/nexu-io/opentv",
-  "https://github.com/generated-computers/gcpu",
-  "https://github.com/valen-team/open-skydive",
-  "https://huggingface.co/facebook/sam3",
-  "https://huggingface.co/atomicchat/deepseek-v4.1-flash-1214-uncensored-gsq-rco-gguf",
-  "https://huggingface.co/banyohavlusu23/qwen4-35b-a3b-fable-5-coding-distilled-gguf",
   "https://arxiv.org/abs/2612.29327",
   "https://arxiv.org/abs/2612.28819",
   "https://arxiv.org/abs/2612.17766",
@@ -151,6 +141,16 @@
   "https://github.com/alisharjeell/buadive",
   "https://huggingface.co/openbmb/minicpm-o-5_5",
   "https://huggingface.co/inclusionai/agent-venus-35ba3b",
-  "https://huggingface.co/ista-daslab/nemochonk-nano-95b-a7b-preview-gsq-rco-gguf"
+  "https://huggingface.co/ista-daslab/nemochonk-nano-95b-a7b-preview-gsq-rco-gguf",
+  "https://arxiv.org/abs/2612.49042",
+  "https://arxiv.org/abs/2612.47348",
+  "https://arxiv.org/abs/2612.44359",
+  "https://arxiv.org/abs/2609.37656",
+  "https://github.com/vibheksoni/skydive-sdk",
+  "https://github.com/skydivelight/skydivelight",
+  "https://github.com/kingao294/voicedive",
+  "https://huggingface.co/oracomputing/muse-glimmer-1.5-30b-ora-gguf",
+  "https://huggingface.co/vllm-sr/mobius-1-flash",
+  "https://huggingface.co/facebook/stem-fission"
  ]
 }
